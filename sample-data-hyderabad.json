@@ -1,0 +1,1128 @@
+{
+    "restaurants": [
+        {
+            "name": "Hyderabadi Delights",
+            "cuisine": [
+                "Indian",
+                "Hyderabadi"
+            ],
+            "description": "Authentic Hyderabadi cuisine since 1985. Famous for Biryani and Haleem. A heritage restaurant preserving traditional recipes passed down through generations.",
+            "location": "Secunderabad",
+            "address": "123 AP Road, Secunderabad, Hyderabad 500003",
+            "phone": "+91-40-27656789",
+            "price_range": "moderate",
+            "rating": 4.7,
+            "tags": [
+                "authentic",
+                "biryani",
+                "family-friendly",
+                "heritage"
+            ],
+            "working_hours": {
+                "monday_to_friday": "11:00 AM - 11:00 PM",
+                "saturday": "11:00 AM - 12:00 AM",
+                "sunday": "12:00 PM - 11:00 PM"
+            },
+            "menus": [
+                {
+                    "name": "Chicken Biryani",
+                    "description": "Fragrant basmati rice cooked with tender chicken and aromatic spices",
+                    "price": 250,
+                    "category": "Main Course",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Mutton Biryani",
+                    "description": "Premium mutton cooked with basmati rice and traditional spices",
+                    "price": 320,
+                    "category": "Main Course",
+                    "vegetarian": false,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Vegetable Biryani",
+                    "description": "Mixed vegetables with fragrant basmati rice and herbs",
+                    "price": 180,
+                    "category": "Main Course",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Hyderabadi Haleem",
+                    "description": "Slow-cooked meat with lentils and spices, served with naan",
+                    "price": 280,
+                    "category": "Main Course",
+                    "vegetarian": false,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Chicken Korma",
+                    "description": "Creamy chicken curry with coconut and almonds",
+                    "price": 240,
+                    "category": "Curries",
+                    "vegetarian": false,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Butter Chicken",
+                    "description": "Tender chicken in rich tomato and butter gravy",
+                    "price": 260,
+                    "category": "Curries",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Dal Makhni",
+                    "description": "Creamy black lentils cooked overnight with butter and cream",
+                    "price": 160,
+                    "category": "Curries",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Paneer Tikka Masala",
+                    "description": "Cottage cheese tikka in aromatic tomato-based gravy",
+                    "price": 220,
+                    "category": "Curries",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Nihari",
+                    "description": "Slow-cooked meat stew with thick gravy and traditional spices",
+                    "price": 270,
+                    "category": "Main Course",
+                    "vegetarian": false,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Tandoori Chicken",
+                    "description": "Half chicken marinated and roasted in clay oven",
+                    "price": 290,
+                    "category": "Tandoor",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Seekh Kebab",
+                    "description": "Minced meat with spices grilled on skewer",
+                    "price": 200,
+                    "category": "Starters",
+                    "vegetarian": false,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Paneer Tikka",
+                    "description": "Cottage cheese cubes marinated and roasted in tandoor",
+                    "price": 180,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Samosa (Pair)",
+                    "description": "Crispy fried pastry with spiced potato and peas filling",
+                    "price": 60,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Shami Kebab",
+                    "description": "Spiced meat kebab fried to golden perfection",
+                    "price": 150,
+                    "category": "Starters",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Chicken Shawarma",
+                    "description": "Marinated chicken cooked on vertical spit, served with sauce",
+                    "price": 210,
+                    "category": "Main Course",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Paratha (Single)",
+                    "description": "Layered Indian bread cooked with butter",
+                    "price": 40,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Naan (Single)",
+                    "description": "Traditional Indian bread from tandoor",
+                    "price": 35,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Garlic Naan",
+                    "description": "Naan topped with garlic and coriander",
+                    "price": 45,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Raita",
+                    "description": "Yogurt with cucumber, tomato and cumin",
+                    "price": 50,
+                    "category": "Sides",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Gulab Jamun (2pc)",
+                    "description": "Soft balls of khoya soaked in sugar syrup",
+                    "price": 80,
+                    "category": "Desserts",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Kheer",
+                    "description": "Rice pudding with milk, nuts and cardamom",
+                    "price": 70,
+                    "category": "Desserts",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                }
+            ]
+        },
+        {
+            "name": "Spice Garden Hyderabad",
+            "cuisine": [
+                "Indian",
+                "Andhra"
+            ],
+            "description": "Modern Andhra cuisine with traditional flavors. Known for authentic pickles and fiery curries that satisfy true spice lovers.",
+            "location": "Jubilee Hills",
+            "address": "456 Main Road, Jubilee Hills, Hyderabad 500033",
+            "phone": "+91-40-40236543",
+            "price_range": "moderate",
+            "rating": 4.5,
+            "tags": [
+                "andhra-cuisine",
+                "spicy",
+                "authentic",
+                "pickles"
+            ],
+            "working_hours": {
+                "monday_to_friday": "11:30 AM - 10:30 PM",
+                "saturday": "11:00 AM - 11:00 PM",
+                "sunday": "12:00 PM - 10:30 PM"
+            },
+            "menus": [
+                {
+                    "name": "Andhra Chicken Biryani",
+                    "description": "Spicy Andhra-style biryani with raw mango and tamarind",
+                    "price": 280,
+                    "category": "Main Course",
+                    "vegetarian": false,
+                    "spicy_level": "very_spicy"
+                },
+                {
+                    "name": "Gongura Mutton",
+                    "description": "Tender mutton with sour spinach leaves and spices",
+                    "price": 310,
+                    "category": "Curries",
+                    "vegetarian": false,
+                    "spicy_level": "very_spicy"
+                },
+                {
+                    "name": "Fish Curry Andhra",
+                    "description": "Fresh fish in spicy tomato and coriander gravy",
+                    "price": 300,
+                    "category": "Curries",
+                    "vegetarian": false,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Chepala Pulusu",
+                    "description": "Tangy fish stew with tamarind and dried chilies",
+                    "price": 290,
+                    "category": "Curries",
+                    "vegetarian": false,
+                    "spicy_level": "very_spicy"
+                },
+                {
+                    "name": "Natukodi Fry",
+                    "description": "Country chicken fried with fresh turmeric and chilies",
+                    "price": 280,
+                    "category": "Tandoor",
+                    "vegetarian": false,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Aloo Fry Andhra",
+                    "description": "Crispy potatoes tossed with green chilies and ginger",
+                    "price": 140,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Brinjal Fry",
+                    "description": "Crispy fried brinjal with peanut powder and spices",
+                    "price": 130,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Mirchi Bajji",
+                    "description": "Green chili fritters dipped in gram flour batter",
+                    "price": 80,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Gongura Chicken Curry",
+                    "description": "Chicken cooked with sour gongura leaves",
+                    "price": 260,
+                    "category": "Curries",
+                    "vegetarian": false,
+                    "spicy_level": "very_spicy"
+                },
+                {
+                    "name": "Chole Bhature",
+                    "description": "Fluffy fried bread served with spiced chickpeas",
+                    "price": 150,
+                    "category": "Main Course",
+                    "vegetarian": true,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Pesarattu",
+                    "description": "Green moong dal crepe served with spicy chutney",
+                    "price": 100,
+                    "category": "Breakfast",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Andhra Pickle",
+                    "description": "Homemade mango or chili pickle, per jar",
+                    "price": 50,
+                    "category": "Condiments",
+                    "vegetarian": true,
+                    "spicy_level": "very_spicy"
+                },
+                {
+                    "name": "Prawn Fry",
+                    "description": "Crispy fried prawns with curry leaves and green chilies",
+                    "price": 320,
+                    "category": "Main Course",
+                    "vegetarian": false,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Telangana Mutton Fry",
+                    "description": "Spiced mutton pieces fried with potatoes and onions",
+                    "price": 300,
+                    "category": "Main Course",
+                    "vegetarian": false,
+                    "spicy_level": "very_spicy"
+                },
+                {
+                    "name": "Okra Fry",
+                    "description": "Lady finger fried with peanuts and dried chilies",
+                    "price": 120,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Naan Andhra",
+                    "description": "Traditional naan topped with green chilies",
+                    "price": 50,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Lachcha Paratha",
+                    "description": "Multi-layered paratha cooked with ghee",
+                    "price": 60,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Tomato Rice",
+                    "description": "Rice cooked with fresh tomatoes and spices",
+                    "price": 110,
+                    "category": "Rice",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Tamarind Rice",
+                    "description": "Tangy rice with peanuts and cashews",
+                    "price": 120,
+                    "category": "Rice",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Jaggery Payasam",
+                    "description": "Traditional dessert with rice, milk and jaggery",
+                    "price": 90,
+                    "category": "Desserts",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                }
+            ]
+        },
+        {
+            "name": "Royal Nizami",
+            "cuisine": [
+                "Indian",
+                "Nizami"
+            ],
+            "description": "Nizami cuisine with royal heritage recipes from the Nizam's kitchen. Specializing in Lucknowi and Hyderabadi royal dishes.",
+            "location": "Nampally",
+            "address": "789 Heritage Lane, Nampally, Hyderabad 500001",
+            "phone": "+91-40-23451234",
+            "price_range": "expensive",
+            "rating": 4.8,
+            "tags": [
+                "royal",
+                "nizami",
+                "fine-dining",
+                "heritage"
+            ],
+            "working_hours": {
+                "monday_to_friday": "12:00 PM - 3:00 PM, 7:00 PM - 11:00 PM",
+                "saturday": "12:00 PM - 3:00 PM, 7:00 PM - 12:00 AM",
+                "sunday": "12:00 PM - 3:00 PM, 7:00 PM - 11:00 PM"
+            },
+            "menus": [
+                {
+                    "name": "Dum Pukht Mutton Biryani",
+                    "description": "Slow-cooked biryani with sealed lid cooking technique (500g)",
+                    "price": 450,
+                    "category": "Main Course",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Royal Lamb Korma",
+                    "description": "Lamb in creamy sauce with saffron and dried fruits",
+                    "price": 480,
+                    "category": "Curries",
+                    "vegetarian": false,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Lucknowi Kebab Curry",
+                    "description": "Seekh kebabs in aromatic gravy with cream",
+                    "price": 420,
+                    "category": "Main Course",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Shahi Chicken Roast",
+                    "description": "Whole chicken marinated in yogurt and royal spices",
+                    "price": 500,
+                    "category": "Tandoor",
+                    "vegetarian": false,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Saffron Chicken Shahi",
+                    "description": "Chicken breast in white creamy sauce with saffron",
+                    "price": 380,
+                    "category": "Curries",
+                    "vegetarian": false,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Paneer Makhani Royale",
+                    "description": "Premium cottage cheese in butter sauce with fenugreek",
+                    "price": 280,
+                    "category": "Curries",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Royal Seekh Kabab (4pc)",
+                    "description": "Premium minced meat kabab with royal spice blend",
+                    "price": 350,
+                    "category": "Starters",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Shami Kabab Royale (4pc)",
+                    "description": "Soft lentil and meat kabab with traditional recipe",
+                    "price": 320,
+                    "category": "Starters",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Galawati Kabab (4pc)",
+                    "description": "Melt-in-mouth kabab made from finely minced meat",
+                    "price": 380,
+                    "category": "Starters",
+                    "vegetarian": false,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Vegetable Shami Kabab (4pc)",
+                    "description": "Lentil and vegetable kabab for vegetarians",
+                    "price": 240,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Awadhi Dum Aloo",
+                    "description": "Whole potatoes slow-cooked in yogurt-based gravy",
+                    "price": 240,
+                    "category": "Main Course",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Khichdi Royal",
+                    "description": "Rice and lentils cooked with vegetables and spices (comfort food)",
+                    "price": 200,
+                    "category": "Main Course",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Roomali Roti",
+                    "description": "Thin paper-like bread, very light and delicate",
+                    "price": 60,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Sheermal",
+                    "description": "Sweet saffron flavored traditional Lucknowi bread",
+                    "price": 80,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Puri (2pc)",
+                    "description": "Deep fried bread, crispy and fluffy",
+                    "price": 50,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Royal Raita",
+                    "description": "Yogurt with cucumber, pomegranate and spiced cumin",
+                    "price": 80,
+                    "category": "Sides",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Shahi Tukda",
+                    "description": "Fried bread soaked in sweetened condensed milk with nuts",
+                    "price": 150,
+                    "category": "Desserts",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Phirni",
+                    "description": "Rice flour pudding with rose petals and nuts",
+                    "price": 130,
+                    "category": "Desserts",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Falooda",
+                    "description": "Rose-flavored cold dessert with vermicelli and ice cream",
+                    "price": 140,
+                    "category": "Desserts",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Badam Milk",
+                    "description": "Warm almond milk with aromatic spices",
+                    "price": 100,
+                    "category": "Beverages",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                }
+            ]
+        },
+        {
+            "name": "Masala Magic",
+            "cuisine": [
+                "Indian",
+                "North Indian"
+            ],
+            "description": "North Indian cuisine with modern twist. Offering authentic recipes from across India with contemporary presentation.",
+            "location": "Kukatpally",
+            "address": "321 Food Court, Kukatpally, Hyderabad 500072",
+            "phone": "+91-40-55447789",
+            "price_range": "budget",
+            "rating": 4.4,
+            "tags": [
+                "north-indian",
+                "budget-friendly",
+                "family",
+                "casual"
+            ],
+            "working_hours": {
+                "monday_to_friday": "11:00 AM - 10:00 PM",
+                "saturday": "10:30 AM - 10:30 PM",
+                "sunday": "10:30 AM - 10:00 PM"
+            },
+            "menus": [
+                {
+                    "name": "Chicken Tikka Biryani",
+                    "description": "Biryani with grilled chicken tikka pieces",
+                    "price": 210,
+                    "category": "Main Course",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Mixed Veg Biryani",
+                    "description": "Seasonal vegetables with fragrant rice",
+                    "price": 130,
+                    "category": "Main Course",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Palak Paneer",
+                    "description": "Spinach and cottage cheese curry",
+                    "price": 160,
+                    "category": "Curries",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Chole Kulche",
+                    "description": "Chickpeas with fluffy bread",
+                    "price": 100,
+                    "category": "Main Course",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Rajma Rice",
+                    "description": "Kidney beans curry with steamed rice",
+                    "price": 110,
+                    "category": "Main Course",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Chicken Tandoori (Half)",
+                    "description": "Marinated chicken grilled in tandoor",
+                    "price": 200,
+                    "category": "Tandoor",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Paneer Tikka (6pc)",
+                    "description": "Grilled cottage cheese cubes",
+                    "price": 140,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Chicken 65",
+                    "description": "Spicy chicken starter with aromatic spices",
+                    "price": 160,
+                    "category": "Starters",
+                    "vegetarian": false,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Hara Bhara Kabab",
+                    "description": "Green vegetable kabab with spinach and potato",
+                    "price": 120,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Aloo Tikki",
+                    "description": "Potato patty served with chutney",
+                    "price": 80,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Chicken Fried Rice",
+                    "description": "Rice stir-fried with chicken and vegetables",
+                    "price": 150,
+                    "category": "Rice",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Veg Hakka Noodles",
+                    "description": "Stir-fried noodles with mixed vegetables",
+                    "price": 120,
+                    "category": "Indo-Chinese",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Chow Mein with Egg",
+                    "description": "Noodles stir-fried with egg and vegetables",
+                    "price": 130,
+                    "category": "Indo-Chinese",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Roti (2pc)",
+                    "description": "Whole wheat Indian bread",
+                    "price": 30,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Stuffed Paratha",
+                    "description": "Paratha with potato or paneer filling",
+                    "price": 70,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Butter Roti",
+                    "description": "Roti topped with butter",
+                    "price": 40,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Fry Rice",
+                    "description": "Simple fried rice with basic vegetables",
+                    "price": 100,
+                    "category": "Rice",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Lachcha Gobi",
+                    "description": "Shredded cabbage stir-fried with spices",
+                    "price": 110,
+                    "category": "Sides",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Raita",
+                    "description": "Yogurt with cucumber and spices",
+                    "price": 40,
+                    "category": "Sides",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Mango Lassi",
+                    "description": "Yogurt drink with fresh mango",
+                    "price": 60,
+                    "category": "Beverages",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                }
+            ]
+        },
+        {
+            "name": "Tandoor Express",
+            "cuisine": [
+                "Indian",
+                "Tandoori"
+            ],
+            "description": "Specialized tandoori restaurant with clay-oven expertise. All meats and breads cooked in traditional tandoor.",
+            "location": "Banjara Hills",
+            "address": "654 Restaurant Plaza, Banjara Hills, Hyderabad 500034",
+            "phone": "+91-40-66889900",
+            "price_range": "moderate",
+            "rating": 4.6,
+            "tags": [
+                "tandoori",
+                "grilled",
+                "authentic",
+                "meat-lovers"
+            ],
+            "working_hours": {
+                "monday_to_friday": "11:30 AM - 11:00 PM",
+                "saturday": "11:00 AM - 12:00 AM",
+                "sunday": "12:00 PM - 11:00 PM"
+            },
+            "menus": [
+                {
+                    "name": "Tandoori Chicken (Full)",
+                    "description": "Whole chicken marinated and roasted",
+                    "price": 420,
+                    "category": "Tandoor",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Tandoori Chicken (Half)",
+                    "description": "Half chicken tandoori",
+                    "price": 240,
+                    "category": "Tandoor",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Tandoori Fish",
+                    "description": "Fresh fish steaks grilled in tandoor",
+                    "price": 350,
+                    "category": "Tandoor",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Tandoori Prawns",
+                    "description": "Large prawns marinated and grilled",
+                    "price": 380,
+                    "category": "Tandoor",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Seekh Kebab (4pc)",
+                    "description": "Minced meat on skewer from tandoor",
+                    "price": 220,
+                    "category": "Starters",
+                    "vegetarian": false,
+                    "spicy_level": "spicy"
+                },
+                {
+                    "name": "Paneer Seekh",
+                    "description": "Cottage cheese on skewer grilled",
+                    "price": 180,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Mix Grill Platter",
+                    "description": "Assorted tandoori items for 2",
+                    "price": 450,
+                    "category": "Tandoor",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Tandoori Vegetables",
+                    "description": "Bell peppers, onions, mushrooms grilled",
+                    "price": 140,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Malai Tikka",
+                    "description": "Chicken breast in cream marinade",
+                    "price": 200,
+                    "category": "Tandoor",
+                    "vegetarian": false,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Hariyali Chicken",
+                    "description": "Chicken with green herb marinade",
+                    "price": 210,
+                    "category": "Tandoor",
+                    "vegetarian": false,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Tandoori Naan (4pc)",
+                    "description": "Fresh naan from tandoor",
+                    "price": 80,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Tandoori Kulcha",
+                    "description": "Kulcha with onion and spices",
+                    "price": 90,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Tandoori Roti (4pc)",
+                    "description": "Whole wheat bread from tandoor",
+                    "price": 60,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Kasuri Naan",
+                    "description": "Naan with dried fenugreek leaves",
+                    "price": 100,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Puri (4pc)",
+                    "description": "Deep fried puffy bread",
+                    "price": 80,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Tandoori Paneer Tikka",
+                    "description": "Cottage cheese grilled in tandoor",
+                    "price": 170,
+                    "category": "Tandoor",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Galauti Kebab (4pc)",
+                    "description": "Soft minced meat kebab",
+                    "price": 200,
+                    "category": "Starters",
+                    "vegetarian": false,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Dal Makhni",
+                    "description": "Creamy lentils overnight cooking",
+                    "price": 150,
+                    "category": "Curries",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Raita",
+                    "description": "Yogurt with cucumber",
+                    "price": 50,
+                    "category": "Sides",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Kheer",
+                    "description": "Traditional rice pudding",
+                    "price": 80,
+                    "category": "Desserts",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                }
+            ]
+        },
+        {
+            "name": "Vegetarian Paradise",
+            "cuisine": [
+                "Indian",
+                "Vegetarian"
+            ],
+            "description": "100% vegetarian Indian cuisine with traditional and modern dishes. A paradise for health-conscious diners.",
+            "location": "Ameerpet",
+            "address": "987 Green Street, Ameerpet, Hyderabad 500016",
+            "phone": "+91-40-45123456",
+            "price_range": "budget",
+            "rating": 4.3,
+            "tags": [
+                "vegetarian",
+                "vegan-options",
+                "healthy",
+                "organic"
+            ],
+            "working_hours": {
+                "monday_to_friday": "11:00 AM - 10:00 PM",
+                "saturday": "10:00 AM - 10:30 PM",
+                "sunday": "10:00 AM - 10:00 PM"
+            },
+            "menus": [
+                {
+                    "name": "Vegetable Biryani",
+                    "description": "Mixed vegetables with fragrant basmati rice",
+                    "price": 150,
+                    "category": "Main Course",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Paneer Fried Rice",
+                    "description": "Rice stir-fried with paneer and vegetables",
+                    "price": 140,
+                    "category": "Rice",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Dal Tadka",
+                    "description": "Yellow lentils with tomato and spice tempering",
+                    "price": 120,
+                    "category": "Curries",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Chana Masala",
+                    "description": "Chickpeas in spiced tomato gravy",
+                    "price": 110,
+                    "category": "Curries",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Paneer Butter Masala",
+                    "description": "Cottage cheese in creamy tomato sauce",
+                    "price": 180,
+                    "category": "Curries",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Baingan Bharta",
+                    "description": "Roasted eggplant with spices",
+                    "price": 130,
+                    "category": "Curries",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Aloo Gobi",
+                    "description": "Potatoes and cauliflower dry curry",
+                    "price": 120,
+                    "category": "Curries",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Methi Paneer",
+                    "description": "Cottage cheese with fenugreek leaves",
+                    "price": 160,
+                    "category": "Curries",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Vegetable Hakka Noodles",
+                    "description": "Indo-Chinese noodles with vegetables",
+                    "price": 100,
+                    "category": "Indo-Chinese",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Vegetable Spring Roll (4pc)",
+                    "description": "Crispy rolls with vegetable filling",
+                    "price": 100,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Paneer Tikka (6pc)",
+                    "description": "Marinated and grilled cottage cheese",
+                    "price": 140,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Hara Bhara Kabab (4pc)",
+                    "description": "Green vegetable kabab",
+                    "price": 110,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Samosa (4pc)",
+                    "description": "Crispy pastry with potato filling",
+                    "price": 80,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Onion Bhaji",
+                    "description": "Onion fritters in gram flour batter",
+                    "price": 90,
+                    "category": "Starters",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Roti (2pc)",
+                    "description": "Whole wheat Indian bread",
+                    "price": 30,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Rotli (4pc)",
+                    "description": "Bajra whole grain bread",
+                    "price": 50,
+                    "category": "Breads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Veg Hakka Rice",
+                    "description": "Stir-fried rice with vegetables",
+                    "price": 90,
+                    "category": "Rice",
+                    "vegetarian": true,
+                    "spicy_level": "medium"
+                },
+                {
+                    "name": "Jeera Rice",
+                    "description": "Rice with cumin seeds",
+                    "price": 70,
+                    "category": "Rice",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Mixed Fruit Salad",
+                    "description": "Fresh seasonal fruits with yogurt",
+                    "price": 80,
+                    "category": "Salads",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                },
+                {
+                    "name": "Gajar Halwa",
+                    "description": "Carrot pudding with nuts",
+                    "price": 100,
+                    "category": "Desserts",
+                    "vegetarian": true,
+                    "spicy_level": "mild"
+                }
+            ]
+        }
+    ]
+}
